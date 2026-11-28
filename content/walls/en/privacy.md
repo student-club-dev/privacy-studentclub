@@ -52,7 +52,7 @@ See https://policies.google.com/technologies/ads.
 
 ## 7. Purchases
 Blockmaze Premium is sold through Google Play or the App Store. They process the payment; we never
-receive your card details. We only receive confirmation that the subscription is active.
+receive your card details. We only receive confirmation that the subscription or Lifetime purchase is active.
 
 ## 8. Deleting your data
 Profile → Settings → **Delete online account** deletes your online account at once, with its rating,

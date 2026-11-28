@@ -53,7 +53,7 @@ Batafsil: https://policies.google.com/technologies/ads.
 
 ## 7. Xaridlar
 Blockmaze Premium Google Play yoki App Store orqali sotiladi. To'lovni ular amalga oshiradi; karta
-ma'lumotlari bizga kelmaydi, faqat obuna faolligi haqida tasdiq keladi.
+ma'lumotlari bizga kelmaydi, faqat obuna yoki umrbod xarid faolligi haqida tasdiq keladi.
 
 ## 8. Ma'lumotni o'chirish
 Profil → Sozlamalar → **Onlayn hisobni o'chirish** onlayn hisobni reyting, o'yinlar, tangalar,

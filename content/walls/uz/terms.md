@@ -10,7 +10,8 @@ _Versiya 2.0 · Amal qiladi: 2026-12-01_
 3. **Tangalar va skinlar.** Bular faqat ilova ichidagi virtual narsalar. Pul qiymati yo'q, pulga
    almashtirilmaydi va boshqaga o'tkazilmaydi (qonun boshqacha talab qilmasa). Xato yoki chit
    orqali olingan balans tuzatilishi mumkin.
-4. **Blockmaze Premium.** Avtomatik yangilanadigan haftalik obuna: reklamasiz, cheksiz o'yin tahlili va
+4. **Blockmaze Premium.** Bir martalik "Umrbod" xarid (obuna emas; Premium uni sotib olgan do'kon
+   hisobida qoladi) yoki avtomatik yangilanadigan haftalik obuna: reklamasiz, cheksiz o'yin tahlili va
    ko'rsatilgan boshqa imkoniyatlar. To'lov tasdiqlanganda Google Play yoki Apple ID hisobidan
    olinadi. Joriy davr tugashidan kamida 24 soat oldin bekor qilinmasa, har hafta yangilanadi.
    Boshqarish va bekor qilish — do'kon hisobi sozlamalarida. Pulni qaytarish Google Play va App
