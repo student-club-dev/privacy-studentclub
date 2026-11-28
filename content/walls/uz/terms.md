@@ -1,8 +1,8 @@
-# Walls — Foydalanish shartlari
+# Blockmaze Meme — Foydalanish shartlari
 
 _Versiya 2.0 · Amal qiladi: 2026-12-01_
 
-1. **Ilova.** Walls shaxsiy ko'ngilochar maqsadda "qanday bo'lsa shundayligicha" taqdim etiladi.
+1. **Ilova.** Blockmaze Meme shaxsiy ko'ngilochar maqsadda "qanday bo'lsa shundayligicha" taqdim etiladi.
    Biz imkoniyatlarni, jumladan onlayn o'yinni o'zgartirishimiz yoki to'xtatishimiz mumkin.
 2. **Onlayn o'yin.** Haqoratsiz, boshqa odam nomini olmagan, reklama va havolasiz nom tanlang.
    Reyting yoki tangalarni o'zgartirish uchun chit, bot, ataylab yutqazish yoki xatolardan
@@ -10,7 +10,7 @@ _Versiya 2.0 · Amal qiladi: 2026-12-01_
 3. **Tangalar va skinlar.** Bular faqat ilova ichidagi virtual narsalar. Pul qiymati yo'q, pulga
    almashtirilmaydi va boshqaga o'tkazilmaydi (qonun boshqacha talab qilmasa). Xato yoki chit
    orqali olingan balans tuzatilishi mumkin.
-4. **Walls Premium.** Avtomatik yangilanadigan haftalik obuna: reklamasiz, cheksiz o'yin tahlili va
+4. **Blockmaze Premium.** Avtomatik yangilanadigan haftalik obuna: reklamasiz, cheksiz o'yin tahlili va
    ko'rsatilgan boshqa imkoniyatlar. To'lov tasdiqlanganda Google Play yoki Apple ID hisobidan
    olinadi. Joriy davr tugashidan kamida 24 soat oldin bekor qilinmasa, har hafta yangilanadi.
    Boshqarish va bekor qilish — do'kon hisobi sozlamalarida. Pulni qaytarish Google Play va App

@@ -1,8 +1,8 @@
-# Walls — Privacy Policy
+# Blockmaze Meme — Privacy Policy
 
 _Version 2.0 · Effective: 2026-12-01_
 
-Walls ("the app") is a board game you can play against the computer, with a friend on one phone
+Blockmaze Meme ("the app") is a board game you can play against the computer, with a friend on one phone
 or online against other players. This policy explains what data is involved and why.
 Contact: quvonchbekgafurov07@gmail.com.
 
@@ -43,7 +43,7 @@ Like any web server, ours records technical logs (IP address, time, request) for
 keeps them only as long as needed for that.
 
 ## 6. Advertising (Google AdMob)
-If you don't have Walls Premium, the app shows ads from Google AdMob. Google may collect your
+If you don't have Blockmaze Premium, the app shows ads from Google AdMob. Google may collect your
 device's advertising identifier, IP address (approximate location), information about ad
 interactions and diagnostic data, to show and measure ads and prevent fraud. In the EEA, the UK
 and Switzerland we ask for your consent first and you can change it any time in
@@ -51,7 +51,7 @@ Profile → Privacy settings. On iOS, tracking happens only if you allow it in t
 See https://policies.google.com/technologies/ads.
 
 ## 7. Purchases
-Walls Premium is sold through Google Play or the App Store. They process the payment; we never
+Blockmaze Premium is sold through Google Play or the App Store. They process the payment; we never
 receive your card details. We only receive confirmation that the subscription is active.
 
 ## 8. Deleting your data

@@ -59,7 +59,7 @@ def page(lang, doc, title, body, prefix):
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{doc}.html"><span class="dot"></span>Walls</a>
+    <a class="brand" href="{doc}.html"><span class="dot"></span>Blockmaze Meme</a>
     <nav class="langs" aria-label="Language">{langs}</nav>
   </div>
   <div class="wrap"><nav class="tabs" aria-label="Documents">{nav}</nav></div>
@@ -71,8 +71,8 @@ def page(lang, doc, title, body, prefix):
 </article>
 </main>
 <footer class="wrap foot">
-  <p>Walls · <a href="mailto:{EMAIL_ADDR}">{EMAIL_ADDR}</a></p>
-  <p>© 2026 Walls</p>
+  <p>Blockmaze Meme · <a href="mailto:{EMAIL_ADDR}">{EMAIL_ADDR}</a></p>
+  <p>© 2026 Blockmaze Meme</p>
 </footer>
 </body>
 </html>
@@ -93,7 +93,7 @@ def build():
                 written.append(f"walls/{doc}.html")
     (OUT / "index.html").write_text(
         '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy.html">'
-        '<title>Walls</title><a href="privacy.html">Walls — Privacy Policy</a>\n',
+        '<title>Blockmaze Meme</title><a href="privacy.html">Blockmaze Meme — Privacy Policy</a>\n',
         encoding="utf-8",
     )
     written.append("walls/index.html")
