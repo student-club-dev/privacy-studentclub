@@ -1,8 +1,8 @@
-# Blockmaze Meme — Maxfiylik siyosati
+# Blockade Meme — Maxfiylik siyosati
 
 _Versiya 2.0 · Amal qiladi: 2026-12-01_
 
-Blockmaze Meme ("ilova") — kompyuterga qarshi, bitta telefonda ikki kishi yoki onlayn boshqa o'yinchilar
+Blockade Meme ("ilova") — kompyuterga qarshi, bitta telefonda ikki kishi yoki onlayn boshqa o'yinchilar
 bilan o'ynaladigan stol o'yini. Bu yerda qanday ma'lumot ishlatilishi va nima uchunligi yozilgan.
 Aloqa: quvonchbekgafurov07@gmail.com.
 
@@ -44,7 +44,7 @@ Har qanday veb-server kabi bizniki ham xavfsizlik uchun texnik jurnal (IP manzil
 yuritadi va uni faqat shu maqsad uchun kerakli muddat saqlaydi.
 
 ## 6. Reklama (Google AdMob)
-Blockmaze Premium bo'lmasa, ilova Google AdMob reklamasini ko'rsatadi. Google reklamani ko'rsatish,
+Blockade Premium bo'lmasa, ilova Google AdMob reklamasini ko'rsatadi. Google reklamani ko'rsatish,
 o'lchash va firibgarlikning oldini olish uchun qurilmaning reklama identifikatori, IP manzil
 (taxminiy joylashuv), reklama bilan o'zaro ta'sir va diagnostika ma'lumotlarini yig'ishi mumkin.
 YeIH, Buyuk Britaniya va Shveytsariyada avval rozilik so'raladi; uni Profil → Maxfiylik sozlamalari
@@ -52,7 +52,7 @@ bo'limida o'zgartirish mumkin. iOS'da kuzatuv faqat tizim oynasida ruxsat bersan
 Batafsil: https://policies.google.com/technologies/ads.
 
 ## 7. Xaridlar
-Blockmaze Premium Google Play yoki App Store orqali sotiladi. To'lovni ular amalga oshiradi; karta
+Blockade Premium Google Play yoki App Store orqali sotiladi. To'lovni ular amalga oshiradi; karta
 ma'lumotlari bizga kelmaydi, faqat obuna yoki umrbod xarid faolligi haqida tasdiq keladi.
 
 ## 8. Ma'lumotni o'chirish

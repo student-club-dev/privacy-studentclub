@@ -1,8 +1,8 @@
-# Blockmaze Meme — Terms of Use
+# Blockade Meme — Terms of Use
 
 _Version 2.0 · Effective: 2026-12-01_
 
-1. **The app.** Blockmaze Meme is provided "as is" for personal entertainment. We may change or stop
+1. **The app.** Blockade Meme is provided "as is" for personal entertainment. We may change or stop
    features at any time, including online play.
 2. **Online play.** Choose a player name that is not offensive, does not impersonate anyone and
    contains no ads or links. Do not cheat, use bots, deliberately lose games or abuse bugs to
@@ -10,7 +10,7 @@ _Version 2.0 · Effective: 2026-12-01_
 3. **Coins and skins.** Coins and skins are virtual items for use in the app only. They have no
    money value, cannot be exchanged for money and cannot be transferred, except where the law
    says otherwise. We may adjust balances that were obtained by a bug or cheating.
-4. **Blockmaze Premium.** Available as a one-time Lifetime purchase (no subscription; Premium stays on
+4. **Blockade Premium.** Available as a one-time Lifetime purchase (no subscription; Premium stays on
    the store account that bought it) or as an auto-renewing weekly subscription. Both remove ads and unlocks unlimited
    game reviews and other listed benefits. Payment is charged to your Google Play or Apple ID
    account at confirmation. It renews every week unless cancelled at least 24 hours before the end
