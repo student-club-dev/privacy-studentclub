@@ -1,8 +1,8 @@
 # Personal Data Protection and Processing Policy
 
 **Student Club app**
-Tashkent, edition of 18 November 2026
-**Version:** 3.0
+Tashkent, edition of 18 December 2026
+**Version:** 3.1
 
 This Personal Data Protection and Processing Policy (the **Policy**) sets out how personal data of users of the "Student Club" mobile app is collected, stored, processed, used, transferred and protected.
 
@@ -108,7 +108,9 @@ Personal data is processed in accordance with the Law of the Republic of Uzbekis
 - a) **Eskiz** (Uzbekistan) - to send SMS verification codes: phone number and SMS text;
 - b) **Google** (Firebase Cloud Messaging) - to deliver push notifications: device token and notification text;
 - c) **Hetzner Online GmbH** (Germany) - the hosting provider whose servers run the App;
-- d) competent state authorities - only in the cases and manner provided by law.
+- d) **Klipy** - to search and show GIFs and stickers in chat: the search query (via the App's server) and the device's IP address when a GIF is loaded;
+- e) **OpenFreeMap** - to load map images: the device's IP address and the map area being viewed;
+- f) competent state authorities - only in the cases and manner provided by law.
 
 9.2. Data is transferred to anyone else only with the User's separate consent or on another lawful basis.
 

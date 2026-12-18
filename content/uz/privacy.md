@@ -1,8 +1,8 @@
 # Shaxsiy ma'lumotlarni himoya qilish va qayta ishlash siyosati
 
 **Student Club ilovasi**
-Toshkent sh., 2026-yil 18-noyabr tahriri
-**Versiya:** 3.0
+Toshkent sh., 2026-yil 18-dekabr tahriri
+**Versiya:** 3.1
 
 Mazkur Shaxsiy ma'lumotlarni himoya qilish va qayta ishlash siyosati (bundan buyon matnda - **Siyosat**) "Student Club" mobil ilovasi Foydalanuvchilarining shaxsiy ma'lumotlarini to'plash, saqlash, qayta ishlash, foydalanish, uzatish va himoya qilish tartibini belgilaydi.
 
@@ -108,7 +108,9 @@ Shaxsiy ma'lumotlarni qayta ishlash O'zbekiston Respublikasining "Shaxsga doir m
 - a) **Eskiz** (O'zbekiston) - SMS tasdiqlash kodlarini yuborish uchun: telefon raqami va SMS matni;
 - b) **Google** (Firebase Cloud Messaging) - push bildirishnomalarni yetkazish uchun: qurilma tokeni va bildirishnoma matni;
 - c) **Hetzner Online GmbH** (Germaniya) - Ilova serverlari joylashgan xosting provayderi;
-- d) vakolatli davlat organlariga - faqat qonunchilikda nazarda tutilgan hollarda va tartibda.
+- d) **Klipy** - chatdagi GIF va stikerlarni qidirish va ko'rsatish uchun: qidiruv so'zi (Ilova serveri orqali) hamda GIF yuklanganda qurilmaning IP manzili;
+- e) **OpenFreeMap** - xarita tasvirlarini yuklash uchun: qurilmaning IP manzili va ko'rilayotgan xarita hududi;
+- f) vakolatli davlat organlariga - faqat qonunchilikda nazarda tutilgan hollarda va tartibda.
 
 9.2. Boshqa shaxslarga ma'lumotlar faqat Foydalanuvchining alohida roziligi bilan yoki qonuniy asos mavjud bo'lganda uzatiladi.
 
